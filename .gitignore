@@ -21,3 +21,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+/build
+/dist
+/npm-debug.log*
+
+# WebDriver (optional, but good practice if you don't want to version it)
+/chromedriver.exe
